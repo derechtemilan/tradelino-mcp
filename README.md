@@ -1,5 +1,7 @@
 # Tradelino MCP: paper-trading sandbox for AI agents
 
+[![mcptry](https://mcptry.com/badge/app.tradelino/broker)](https://mcptry.com/servers/app.tradelino/broker)
+
 Tradelino is a remote MCP server that lets Claude, ChatGPT or your own bot trade in a paper-trading portfolio with €25,000 of virtual money at real market prices. There is nothing to install and no API key to paste. Add the URL as a connector, sign in to Tradelino, and approve what the agent may do. Real securities are never traded and real money never moves.
 
 ```text
